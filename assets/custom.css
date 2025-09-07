@@ -1,0 +1,49 @@
+/*
+  This file contains custom CSS styles for the Net Worth Calculator application.
+  Dash automatically loads any CSS files placed in the 'assets' folder.
+*/
+
+/*
+  Fix for the dcc.Slider component where the background track/rail might disappear.
+  This ensures the gray bar is always visible.
+*/
+.rc-slider-rail {
+  background-color: #e9ecef !important; /* A light grey color that matches Bootstrap */
+}
+
+/*
+  Styles for the metric cards (Total Assets, Liabilities, etc.).
+  This ensures they always have a visible border, using the theme colors
+  provided by the 'color' and 'outline' props in the Python code.
+*/
+.metric-card-asset,
+.metric-card-liability,
+.metric-card-networth {
+    border-width: 1px !important;
+    border-style: solid !important;
+}
+
+/*
+  Style for the main section headers (Accordion) to make them stand out with blue text.
+*/
+.accordion-button {
+    background-color: #82a0ce; /* A light aliceblue background for the active section */
+    color: #3c3c3d; /* A standard Bootstrap blue for the text */
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #82a0ce; /* A light aliceblue background for the active section */
+    
+}
+
+/*
+  Styles for the ROI Calculator page to make inputs more compact.
+  This targets the input field inside the dcc.DatePickerSingle component.
+*/
+.compact-date-picker input {
+    font-size: 0.875rem !important; /* Matches .form-control-sm */
+    padding: 0.25rem 0.5rem !important; /* Matches .form-control-sm */
+    height: calc(1.5em + 0.5rem + 2px) !important; /* Matches .form-control-sm */
+    line-height: 1.3;
+}
